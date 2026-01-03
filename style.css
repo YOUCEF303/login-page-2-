@@ -1,0 +1,73 @@
+body {
+    font-family: arial, sans-serif;
+    background: url(T09hfoG.jpeg) no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow:  0 5px 20px rgba(0,0,0,0.3);
+    width: 300px;
+    text-align: center;
+}
+.login-box h2 {
+    margin-bottom: 20px;
+    color:#333;
+}
+.input-box {
+    text-align: left;
+    margin-bottom: 15px;
+}
+.input-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #555;
+}
+.input-box input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+.input-box input:focus {
+    border-color: #66a6ff;
+    box-shadow: -5px 0 5px rgba(97, 158, 233, 0.6);
+}
+button {
+    background: #66a6ff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background: #4d8de3;
+}
+.signup {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.signup a {
+    color: #66a6ff;
+    text-decoration: none;
+}
+.signup a:hover {
+    text-decoration: underline;
+}
+@media (max-width:400px) {
+    .login-box {
+        width: 90%;
+        padding: 20px;
+    }
+}
